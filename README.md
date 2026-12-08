@@ -96,7 +96,7 @@ Additional original simulation outputs:
 ## 📁 Files Included
 
 * Schematics – Circuit schematic, symbol, testbench and load configurations.
-* Similation – Original Cadence DC, transient and AC simulation images.
+* Simulation – Original Cadence DC, transient and AC simulation images.
 * results – Supply voltage and transistor sizing sweep datasets (CSV).
 * docs – Technical measurement notes.
 
